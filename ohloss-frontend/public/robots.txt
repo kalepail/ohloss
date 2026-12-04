@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /account
+Disallow: /signer
+
+Sitemap: https://ohloss.com/sitemap.xml
