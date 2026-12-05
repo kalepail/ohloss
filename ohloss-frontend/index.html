@@ -5,16 +5,64 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0a0a0a" />
-    <title>OHLOSS // FACTION WARFARE</title>
+    <title>OHLOSS — Faction Warfare Game on Stellar</title>
     <meta name="description" content="OHLOSS is a faction-based game on Stellar. Join a faction and compete by wagering faction points across four-day rounds." />
     <link rel="canonical" href="https://ohloss.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OHLOSS" />
+    <meta property="og:title" content="OHLOSS — Faction Warfare Game on Stellar" />
+    <meta property="og:description" content="OHLOSS is a faction-based game on Stellar. Join a faction and compete by wagering faction points across four-day rounds." />
+    <meta property="og:url" content="https://ohloss.com/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="OHLOSS — Faction Warfare Game on Stellar" />
+    <meta name="twitter:description" content="OHLOSS is a faction-based game on Stellar. Join a faction and compete by wagering faction points across four-day rounds." />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "OHLOSS",
+  "url": "https://ohloss.com/",
+  "description": "OHLOSS is a faction-based game on Stellar. Players deposit into a yield-generating vault, earn faction points, and wager those points in games across four-day epochs. The winning faction shares the epoch's yield; deposits are never at stake.",
+  "genre": [
+    "Strategy",
+    "Competitive"
+  ],
+  "gamePlatform": "Web Browser",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Any",
+  "playMode": "MultiPlayer",
+  "isAccessibleForFree": true,
+  "keywords": "Stellar, Soroban, faction game, no-loss game, faction points",
+  "author": {
+    "@type": "Person",
+    "name": "Tyler van der Hoeven",
+    "url": "https://kalepail.com/"
+  }
+}
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"></script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Static summary for crawlers and no-JS visitors. React replaces it on mount. -->
+      <main>
+        <h1>OHLOSS — faction warfare game on Stellar</h1>
+        <p>OHLOSS is a faction-based game on Stellar. Deposit into the vault to earn faction points (FP), then wager FP in games. Every four-day epoch, the winning faction shares the yield. Only the yield is at stake, never your deposit.</p>
+        <h2>Factions</h2>
+        <ul>
+          <li>Gilded Fin: courage, luck, and a little chaos</li>
+          <li>Verdant Hollow: peace is our preference</li>
+          <li>Wobblestone: stone doesn't bend</li>
+        </ul>
+        <h2>How faction points work</h2>
+        <p>Free players get 100 FP per epoch. The deposit multiplier peaks at $1,000 (2.45x) and the time multiplier peaks at 35 days (2.45x), for up to 6x your base FP. Withdrawing more than 50% resets your time multiplier.</p>
+        <h2>For builders</h2>
+        <p>Ship a game, register it, and earn a fee each time players wager FP in it.</p>
+      </main>
+    </div>
     <div class="cf-turnstile"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
