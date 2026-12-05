@@ -10,7 +10,7 @@ export default {
         terminal: {
           bg: '#0a0a0a',
           fg: '#e0e0e0',
-          dim: '#606060',
+          dim: '#8f8f8f',
           accent: '#ffffff',
           hover: '#b0b0b0',
         },

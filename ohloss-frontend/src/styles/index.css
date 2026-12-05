@@ -27,14 +27,13 @@
   }
 
   html {
-    @apply text-terminal-fg;
+    @apply bg-terminal-bg text-terminal-fg;
     font-family: 'IBM Plex Mono', monospace;
-    background: transparent;
+    color-scheme: dark;
   }
 
   body {
-    @apply min-h-screen overflow-x-hidden;
-    background: transparent;
+    @apply min-h-screen overflow-x-hidden bg-terminal-bg text-terminal-fg;
   }
 
   #root {
