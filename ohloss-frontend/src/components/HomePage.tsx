@@ -208,21 +208,21 @@ export function HomePage() {
   }
 
   return (
-    <div className="min-h-screen relative" style={{ zIndex: 1 }}>
+    <div className="min-h-screen relative bg-terminal-bg text-terminal-fg overflow-x-clip" style={{ zIndex: 1 }}>
       <AsciiBackground />
 
       {/* Header */}
-      <header className="fixed top-0 left-0 right-0 z-50 border-b border-terminal-dim bg-terminal-bg/80 backdrop-blur-sm">
-        <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <header className="fixed top-0 left-0 right-0 z-50 border-b border-terminal-dim bg-terminal-bg/90 backdrop-blur-sm">
+        <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
           <button
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="font-mono text-sm tracking-wider"
+            className="font-mono text-sm tracking-wider shrink-0"
           >
             <span className="text-terminal-dim">[</span>
             <span className="text-terminal-fg">OHLOSS</span>
             <span className="text-terminal-dim">]</span>
           </button>
-          <nav className="flex items-center gap-6 text-xs tracking-widest">
+          <nav className="flex items-center gap-4 sm:gap-6 text-xs tracking-wider sm:tracking-widest">
             <button
               onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
               className="text-terminal-dim hover:text-terminal-fg transition-colors"
@@ -252,11 +252,11 @@ export function HomePage() {
       </header>
 
       {/* Hero Section */}
-      <section className="min-h-screen flex flex-col items-center justify-center px-4 pt-16 relative">
+      <section className="min-h-screen flex flex-col items-center justify-center px-4 pt-16 relative z-10">
         {/* All hero content centered together */}
-        <div className="text-center">
+        <div className="text-center max-w-full">
           {/* ASCII Logo */}
-          <pre className="text-[0.35rem] sm:text-[0.5rem] md:text-xs leading-none text-terminal-fg/80 mb-8 font-mono">
+          <pre className="text-[0.35rem] sm:text-[0.5rem] md:text-xs leading-none text-terminal-fg/90 mb-8 font-mono max-w-full overflow-x-auto">
             {ASCII_LOGO}
           </pre>
 
@@ -453,8 +453,8 @@ export function HomePage() {
       </section>
 
       {/* About Section */}
-      <section id="about" className="min-h-screen flex items-center px-4 py-24">
-        <div className="max-w-4xl mx-auto">
+      <section id="about" className="min-h-screen flex items-center px-4 py-24 relative z-10">
+        <div className="max-w-4xl mx-auto w-full">
           <div className="mb-12">
             <p className="text-terminal-dim text-xs tracking-[0.3em] mb-2">{'// SECTION_01 //'}</p>
             <h2 className="text-3xl md:text-4xl font-bold tracking-wider text-terminal-fg">
@@ -484,8 +484,8 @@ export function HomePage() {
             </div>
           </div>
 
-          <div className="mt-8 text-center">
-            <pre className="text-terminal-dim text-xs inline-block text-left">
+          <div className="mt-8 w-full overflow-x-auto text-center">
+            <pre className="text-terminal-dim text-[10px] sm:text-xs leading-snug inline-block text-left">
 {`
   ┌─────────────────────────────────────────┐
   │  DEPOSIT ──► EARN FP ──► PLAY ──► WIN  │
@@ -499,7 +499,7 @@ export function HomePage() {
       </section>
 
       {/* Factions Section */}
-      <section id="factions" className="min-h-screen flex items-center px-4 py-24">
+      <section id="factions" className="min-h-screen flex items-center px-4 py-24 relative z-10">
         <div className="max-w-4xl mx-auto w-full">
           <div className="mb-12">
             <p className="text-terminal-dim text-xs tracking-[0.3em] mb-2">{'// SECTION_02 //'}</p>
@@ -536,7 +536,7 @@ export function HomePage() {
       </section>
 
       {/* Zero Loss Section */}
-      <section id="zero-loss" className="min-h-screen flex items-center px-4 py-24">
+      <section id="zero-loss" className="min-h-screen flex items-center px-4 py-24 relative z-10">
         <div className="max-w-4xl mx-auto w-full">
           <div className="mb-12">
             <p className="text-terminal-dim text-xs tracking-[0.3em] mb-2">{'// SECTION_03 //'}</p>
@@ -545,13 +545,14 @@ export function HomePage() {
             </h2>
           </div>
 
-          <div className="ascii-box p-8 bg-terminal-bg/80 mb-8">
+          <div className="ascii-box p-5 sm:p-8 bg-terminal-bg/85 mb-8">
             <div className="text-center mb-8">
               <p className="text-terminal-fg text-xl tracking-wide mb-2">YOUR PRINCIPAL IS ALWAYS SAFE</p>
               <p className="text-terminal-dim text-sm">DEPOSIT ANYTIME. WITHDRAW ANYTIME. NO LOCKUPS.</p>
             </div>
 
-            <pre className="text-terminal-dim text-xs text-center mb-8">
+            <div className="mb-8 w-full overflow-x-auto">
+              <pre className="text-terminal-dim text-[8.5px] sm:text-xs leading-snug mx-auto w-fit text-left">
 {`
 ┌─────────────────────────────────────────────────────────┐
 │                                                         │
@@ -564,7 +565,8 @@ export function HomePage() {
 │                                                         │
 └─────────────────────────────────────────────────────────┘
 `}
-            </pre>
+              </pre>
+            </div>
 
             <div className="grid md:grid-cols-2 gap-6">
               <div className="border border-terminal-dim p-4">
@@ -591,7 +593,7 @@ export function HomePage() {
       </section>
 
       {/* Free to Play Section */}
-      <section id="strategy" className="min-h-screen flex items-center px-4 py-24">
+      <section id="strategy" className="min-h-screen flex items-center px-4 py-24 relative z-10">
         <div className="max-w-4xl mx-auto w-full">
           <div className="mb-12">
             <p className="text-terminal-dim text-xs tracking-[0.3em] mb-2">{'// SECTION_04 //'}</p>
@@ -645,7 +647,7 @@ export function HomePage() {
       </section>
 
       {/* For Builders Section */}
-      <section id="builders" className="min-h-screen flex items-center px-4 py-24">
+      <section id="builders" className="min-h-screen flex items-center px-4 py-24 relative z-10">
         <div className="max-w-4xl mx-auto w-full">
           <div className="mb-12">
             <p className="text-terminal-dim text-xs tracking-[0.3em] mb-2">{'// SECTION_05 //'}</p>
@@ -654,13 +656,14 @@ export function HomePage() {
             </h2>
           </div>
 
-          <div className="ascii-box p-8 bg-terminal-bg/80 mb-8">
+          <div className="ascii-box p-5 sm:p-8 bg-terminal-bg/85 mb-8">
             <div className="text-center mb-8">
               <p className="text-terminal-fg text-xl tracking-wide mb-2">BUILD GAMES. GET PAID.</p>
               <p className="text-terminal-dim text-sm">EVERY GAME PLAYED GENERATES REVENUE FOR ITS CREATOR</p>
             </div>
 
-            <pre className="text-terminal-dim text-xs text-center mb-8">
+            <div className="mb-8 w-full overflow-x-auto">
+              <pre className="text-terminal-dim text-[9.5px] sm:text-xs leading-snug mx-auto w-fit text-left">
 {`
 ┌────────────────────────────────────────────────┐
 │                                                │
@@ -673,7 +676,8 @@ export function HomePage() {
 │                                                │
 └────────────────────────────────────────────────┘
 `}
-            </pre>
+              </pre>
+            </div>
 
             <div className="grid md:grid-cols-3 gap-4 text-center">
               <div className="border border-terminal-dim p-4">
@@ -703,10 +707,10 @@ export function HomePage() {
       </section>
 
       {/* CTA Section */}
-      <section id="play" className="min-h-[50vh] flex items-center justify-center px-4 py-24">
-        <div className="text-center">
-          <div className="mb-8">
-            <pre className="text-terminal-fg/60 text-xs md:text-sm inline-block">
+      <section id="play" className="min-h-[50vh] flex items-center justify-center px-4 py-24 relative z-10">
+        <div className="text-center max-w-full">
+          <div className="mb-8 max-w-full overflow-x-auto">
+            <pre className="text-terminal-fg text-[11px] sm:text-xs md:text-sm leading-snug inline-block text-left">
 {`
     ╔════════════════════════════════╗
     ║                                ║
